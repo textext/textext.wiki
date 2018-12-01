@@ -19,9 +19,9 @@
 	4a. **pstoedit + ghostscript** (recommended on Windows systems): Install 
 
 	- **pstoedit Version 3.73** or later from [https://sourceforge.net/projects/pstoedit/files/pstoedit/3.73/](https://sourceforge.net/projects/pstoedit/files/pstoedit/3.73/) (`pstoeditsetup_x64.exe` or `pstoeditsetup_win32.exe`). 
-	- **ghostscript Version 9.25** from the [Artifex GitHub Repo](https://github.com/ArtifexSoftware/ghostpdl-downloads/releases): 
-		- [gs925w64.exe 64-bit](https://github.com/ArtifexSoftware/ghostpdl-downloads/releases/download/gs925/gs925w64.exe)
-		- [gs925w32.exe 32-bit](https://github.com/ArtifexSoftware/ghostpdl-downloads/releases/download/gs925/gs925w32.exe)
+	- **ghostscript Version 9.26** from the [Artifex GitHub Repo](https://github.com/ArtifexSoftware/ghostpdl-downloads/releases): 
+		- [gs926w64.exe 64-bit](https://github.com/ArtifexSoftware/ghostpdl-downloads/releases/download/gs926/gs926w64.exe)
+		- [gs926w32.exe 32-bit](https://github.com/ArtifexSoftware/ghostpdl-downloads/releases/download/gs926/gs926w32.exe)
 
 		**DO NOT install ghostscript 9.22!!**
 
