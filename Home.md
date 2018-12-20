@@ -1,4 +1,6 @@
-# TexText - A LaTeX/ XeLaTex/ LuaLaTex extension for Inkscape (releases 0.92, 0.91 and 0.48)
+# This documentation is outdated and only valid for old TexText versions up to 0.8.x. Please go to https://textext.github.io/textext for the most recent releases!
+
+### TexText - A LaTeX/ XeLaTex/ LuaLaTex extension for Inkscape (releases 0.92, 0.91 and 0.48)
 
 This WIKI provides information about installation instructions and usage of TeXText 
 
